@@ -9,7 +9,7 @@ sites:
   - name: Umami Analytics
     url: https://cooperandhunter.sk:8443/api/heartbeat
   - name: n8n AI Server
-    url: http://195.210.28.32:5678/healthz
+    url: https://n8n.cooperandhunter.sk/healthz
 
 assignees:
   - GitLost-dotcom

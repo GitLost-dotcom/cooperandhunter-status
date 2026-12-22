@@ -12,7 +12,7 @@
     "uptimeYear": "99.98%",
     "time": 605,
     "timeDay": 619,
-    "timeWeek": 631,
+    "timeWeek": 674,
     "timeMonth": 611,
     "timeYear": 605,
     "dailyMinutesDown": {
@@ -32,7 +32,7 @@
     "uptimeYear": "100.00%",
     "time": 613,
     "timeDay": 593,
-    "timeWeek": 579,
+    "timeWeek": 608,
     "timeMonth": 618,
     "timeYear": 613,
     "dailyMinutesDown": {}
@@ -50,7 +50,7 @@
     "uptimeYear": "100.00%",
     "time": 585,
     "timeDay": 589,
-    "timeWeek": 584,
+    "timeWeek": 616,
     "timeMonth": 576,
     "timeYear": 585,
     "dailyMinutesDown": {}
@@ -60,17 +60,19 @@
     "url": "http://195.210.28.32:5678/healthz",
     "icon": "https://icons.duckduckgo.com/ip3/195.210.28.32.ico",
     "slug": "n8n-ai-server",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 285,
     "timeDay": 272,
-    "timeWeek": 319,
+    "timeWeek": 334,
     "timeMonth": 295,
     "timeYear": 285,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-22": 0
+    }
   }
 ]

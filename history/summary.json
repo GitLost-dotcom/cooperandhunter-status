@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
-    "time": 607,
-    "timeDay": 735,
-    "timeWeek": 687,
-    "timeMonth": 621,
-    "timeYear": 607,
+    "time": 609,
+    "timeDay": 796,
+    "timeWeek": 693,
+    "timeMonth": 626,
+    "timeYear": 609,
     "dailyMinutesDown": {
       "2026-09-02": 31
     }
@@ -30,11 +30,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 613,
-    "timeDay": 626,
-    "timeWeek": 612,
-    "timeMonth": 620,
-    "timeYear": 613,
+    "time": 616,
+    "timeDay": 926,
+    "timeWeek": 635,
+    "timeMonth": 630,
+    "timeYear": 616,
     "dailyMinutesDown": {}
   },
   {
@@ -49,8 +49,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 585,
-    "timeDay": 610,
-    "timeWeek": 615,
+    "timeDay": 577,
+    "timeWeek": 597,
     "timeMonth": 582,
     "timeYear": 585,
     "dailyMinutesDown": {}
@@ -62,15 +62,15 @@
     "slug": "n8n-ai-server",
     "status": "up",
     "uptime": "99.91%",
-    "uptimeDay": "89.86%",
+    "uptimeDay": "100.00%",
     "uptimeWeek": "98.55%",
     "uptimeMonth": "99.67%",
     "uptimeYear": "99.91%",
-    "time": 292,
-    "timeDay": 703,
-    "timeWeek": 416,
-    "timeMonth": 323,
-    "timeYear": 292,
+    "time": 294,
+    "timeDay": 607,
+    "timeWeek": 454,
+    "timeMonth": 332,
+    "timeYear": 294,
     "dailyMinutesDown": {
       "2026-12-22": 146
     }
